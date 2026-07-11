@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B. Muthamizh | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb,#38bdf8);
+    color:#fff;
+    text-align:center;
+    padding:100px 20px;
+}
+
+header h1{
+    font-size:55px;
+}
+
+header h2{
+    margin:15px 0;
+    font-weight:400;
+}
+
+header p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#fff;
+    color:#2563eb;
+    padding:12px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e3f2fd;
+}
+
+nav{
+    background:#111827;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+.title{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:40px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+}
+
+.skill{
+    background:#2563eb;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:25px;
+}
+
+footer{
+    background:#111827;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+header h1{
+font-size:38px;
+}
+
+nav a{
+display:block;
+margin:10px 0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>B. Muthamizh</h1>
+
+<h2>B.Sc Artificial Intelligence Student</h2>
+
+<p>
+Passionate about Artificial Intelligence, Machine Learning, Web Development, Blockchain Technology, and emerging technologies. I enjoy learning new skills and building innovative projects that solve real-world problems.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+Hello! I'm <strong>B. Muthamizh</strong>, currently pursuing a <strong>B.Sc in Artificial Intelligence</strong>. I have a strong interest in AI, Machine Learning, Python programming, and Web Development. My goal is to become a skilled AI Engineer and contribute to innovative technology solutions.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="card">
+
+<div class="skills">
+
+<div class="skill">Artificial Intelligence</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">Python</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">C Programming</div>
+<div class="skill">Java</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">Problem Solving</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="card">
+
+<h3>Bachelor of Science (B.Sc)</h3>
+
+<p><strong>Course:</strong> Artificial Intelligence</p>
+
+<p>Currently pursuing undergraduate studies with a focus on AI, Machine Learning, Data Science, and Intelligent Systems.</p>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="card">
+<h3>Personal Portfolio Website</h3>
+<p>Designed a modern responsive portfolio website using HTML and CSS.</p>
+</div>
+
+<div class="card">
+<h3>AI Quiz Platform</h3>
+<p>Developed an educational quiz website for Artificial Intelligence concepts.</p>
+</div>
+
+<div class="card">
+<h3>Upcoming AI Projects</h3>
+<p>Working on AI-based applications and web development projects.</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="card">
+
+<p><strong>Name:</strong> B. Muthamizh</p>
+
+<p><strong>Email:</strong> muthamizhbabugsm@gmail.com</p>
+
+<p><strong>Phone:</strong> +91 8838899120</p>
+
+<p><strong>Education:</strong> B.Sc Artificial Intelligence</p>
+
+<p><strong>Country:</strong> India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 B. Muthamizh | Personal Portfolio</p>
+
+</footer>
+
+</body>
+</html>
